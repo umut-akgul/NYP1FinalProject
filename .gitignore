@@ -4,6 +4,18 @@
 # Log file
 *.log
 
+# Build directories
+bin/
+target/
+build/
+out/
+
+# Eclipse IDE
+.metadata/
+.settings/
+.classpath
+.project
+
 # BlueJ files
 *.ctxt
 
